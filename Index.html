@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<base target="_top">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel García Andrade · Marketing y Publicidad</title>
+<meta name="description" content="Portfolio de Gabriel García Andrade, Técnico Superior en Marketing y Publicidad: campañas, landing pages, email marketing y diseño promocional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1B1F4B; --ink-2:#4A4F7A; --bg:#F6F7FF; --card:#fff; --line:#E1E4F5;
+  --coral:#FF6B4A; --sun:#FFC53D; --mint:#22B8A0; --blue:#3A6BFF; --violet:#7B5CFF;
+  --display:'Bricolage Grotesque','Trebuchet MS',sans-serif;
+  --body:'Figtree','Segoe UI',Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#F1F2FF;--ink-2:#B3B8E0;--bg:#0E1030;--card:#171A46;--line:#2A2E66}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--body);overflow-x:hidden}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+
+/* Cabecera */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:.6rem;font:800 1.1rem var(--display);text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:50% 50% 50% 8px;background:linear-gradient(135deg,var(--coral),var(--violet));color:#fff;display:grid;place-items:center;font:800 .85rem var(--display);font-style:normal}
+nav{display:flex;gap:1.6rem}
+nav a{text-decoration:none;font-weight:500;color:var(--ink-2);padding:.25rem 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink);border-color:var(--coral)}
+
+/* Hero */
+.hero{position:relative;padding:4.5rem 0 4rem}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;z-index:-1}
+.b1{width:360px;height:360px;background:var(--violet);top:-80px;right:-60px}
+.b2{width:280px;height:280px;background:var(--sun);bottom:-60px;left:-80px}
+.hello{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem 1rem;font-weight:600;font-size:.92rem;margin-bottom:1.25rem}
+.hello::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--mint);margin-right:.6rem}
+h1{font:800 clamp(2.6rem,6.5vw,4.6rem)/1 var(--display);letter-spacing:-.03em;margin:0 0 1.25rem}
+h1 span{background:linear-gradient(100deg,var(--coral),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font:500 1.25rem/1.45 var(--display);color:var(--ink-2);max-width:30ch;margin:0 0 1.75rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:999px;border:2px solid var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--coral);border-color:var(--coral);color:#fff}
+.collage{position:relative;height:420px}
+.collage img{position:absolute;border-radius:14px;box-shadow:0 14px 30px rgba(27,31,75,.25);border:4px solid var(--card);object-fit:cover}
+.collage .c1{width:52%;height:300px;left:0;top:50px;transform:rotate(-5deg);object-position:top;animation:pop .7s .1s both}
+.collage .c2{width:60%;height:190px;right:0;top:0;transform:rotate(4deg);animation:pop .7s .25s both}
+.collage .c3{width:48%;height:250px;right:6%;bottom:0;transform:rotate(-2deg);object-position:top;animation:pop .7s .4s both}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.94)}}
+
+/* Franja */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:0 0 5rem}
+.strip div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.4rem 1.5rem;border-top:5px solid var(--c)}
+.strip b{display:block;font:800 2.4rem/1 var(--display);color:var(--c)}
+.strip span{color:var(--ink-2);font-size:.95rem}
+
+h2{font:800 clamp(1.9rem,4vw,2.7rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 .6rem}
+.kick{color:var(--ink-2);margin:0 0 1.75rem;max-width:56ch}
+section{padding-bottom:5rem}
+
+/* Filtros */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
+.filters button{font:600 .92rem var(--body);background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;cursor:pointer}
+.filters button:hover{border-color:var(--ink)}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* Proyectos */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;border-bottom:6px solid var(--c);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card[hidden]{display:none}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.card .pic{display:block;line-height:0;background:color-mix(in srgb,var(--c) 14%,var(--card))}
+.card .pic img{width:100%;height:270px;object-fit:cover;object-position:top}
+.body{padding:1.5rem 1.6rem 1.7rem}
+.chip{display:inline-block;background:color-mix(in srgb,var(--c) 16%,var(--card));color:var(--c);font-weight:600;font-size:.82rem;border-radius:999px;padding:.2rem .8rem;margin-bottom:.8rem}
+@media (prefers-color-scheme:light){.chip{color:color-mix(in srgb,var(--c) 70%,#000)}}
+.card h3{font:700 1.45rem/1.2 var(--display);margin:0 0 .5rem}
+.card p{margin:0 0 .8rem;color:var(--ink-2)}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{position:relative;padding-left:1.3rem;margin-bottom:.35rem;color:var(--ink-2);font-size:.97rem}
+.card li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--c)}
+.code{background:color-mix(in srgb,var(--c) 14%,var(--card));border-left:4px solid var(--c);border-radius:8px;padding:.7rem 1rem;margin-top:1rem!important}
+.open{display:inline-block;margin-top:.8rem;font-weight:600;color:var(--ink);text-decoration-color:var(--c);text-decoration-thickness:3px;text-underline-offset:4px}
+
+/* Habilidades */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.skills div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.6rem}
+.skills h3{font:700 1.2rem var(--display);margin:0 0 1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tags span{background:color-mix(in srgb,var(--c) 15%,var(--card));border-radius:999px;padding:.3rem .85rem;font-size:.92rem;font-weight:500}
+
+/* Formación */
+.edu{display:flex;gap:1.25rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.6rem;max-width:640px}
+.edu i{flex:none;width:56px;height:56px;border-radius:16px;background:var(--sun);display:grid;place-items:center;font-size:1.6rem;font-style:normal}
+.edu b{display:block;font:700 1.25rem var(--display)}
+.edu span{color:var(--ink-2)}
+
+/* Contacto */
+.contact{background:linear-gradient(135deg,var(--violet),var(--blue) 60%,var(--mint));color:#fff;border-radius:30px;padding:3.5rem 2.5rem;text-align:center;position:relative;overflow:hidden}
+.contact::before,.contact::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.14)}
+.contact::before{width:220px;height:220px;left:-60px;top:-70px}
+.contact::after{width:160px;height:160px;right:-40px;bottom:-50px}
+.contact h2,.contact p,.contact a{position:relative}
+.contact p{margin:0 auto 1.5rem;max-width:42ch;opacity:.95}
+.mail{display:inline-block;background:#fff;color:#1B1F4B;text-decoration:none;font:700 clamp(1rem,2.6vw,1.4rem) var(--display);padding:.9rem 1.8rem;border-radius:999px;word-break:break-all}
+.mail:hover{background:var(--sun)}
+footer{padding:2rem 0 3rem;color:var(--ink-2);font-size:.88rem;text-align:center}
+
+@media (max-width:900px){
+  .hero .w{grid-template-columns:1fr}
+  .collage{height:360px;max-width:460px}
+  .strip,.skills{grid-template-columns:1fr}
+  .grid,.card.wide{grid-template-columns:1fr}
+  nav{gap:1rem;font-size:.92rem}
+  .logo b{display:none}
+  .contact{padding:2.5rem 1.25rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.collage img{animation:none}.card{transition:none}}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,12,40,.88);display:none;align-items:center;justify-content:center;padding:1.5rem;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:12px;background:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="w">
+    <a class="logo" href="#inicio" aria-label="Inicio"><i>GG</i><b>Gabriel García</b></a>
+    <nav aria-label="Principal">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="w">
+      <div>
+        <span class="hello">Técnico Superior en Marketing y Publicidad</span>
+        <h1>Gabriel <span>García Andrade</span></h1>
+        <p class="sub">Convierto una promoción en una pieza que se entiende, se ve y se compra.</p>
+        <div class="btns">
+          <a class="btn p" href="#proyectos">Ver proyectos</a>
+          <a class="btn" href="#contacto">Contacto</a>
+        </div>
+      </div>
+      <div class="collage" aria-hidden="true">
+        <img class="c1" data-img="terror-aulas.jpg" alt="">
+        <img class="c2" data-img="carrefour.jpg" alt="">
+        <img class="c3" data-img="agallas.jpg" alt="">
+      </div>
+    </div>
+  </div>
+
+  <div class="w">
+    <div class="strip">
+      <div style="--c:var(--coral)"><b>7</b><span>proyectos de comercio, ocio y eventos</span></div>
+      <div style="--c:var(--blue)"><b>5</b><span>formatos: web, landing, chatbot, email y cartel</span></div>
+      <div style="--c:var(--mint)"><b>6</b><span>sectores: gran consumo, mascotas, cine, hogar, perfumería y alimentación</span></div>
+    </div>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <p class="kick">Del cartel a la landing: la idea, la pieza y el lugar donde el cliente la encuentra.</p>
+      <div class="filters" role="group" aria-label="Filtrar proyectos">
+        <button type="button" data-f="todo" aria-pressed="true">Todos</button>
+        <button type="button" data-f="web" aria-pressed="false">Web y landing</button>
+        <button type="button" data-f="redes" aria-pressed="false">Redes y email</button>
+        <button type="button" data-f="grafico" aria-pressed="false">Diseño gráfico</button>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-t="web" style="--c:#22B8A0">
+          <a class="pic" href="#" data-lb aria-label="Ampliar imagen de Sal de la Isla"><img data-img="sal-isla.jpg" alt="Salinas de San Fernando, imagen del sitio Sal de la Isla" loading="lazy"></a>
+          <div class="body">
+            <span class="chip">WordPress · Web corporativa</span>
+            <h3>Sal de la Isla</h3>
+            <p>Web y blog para una empresa familiar de conservas y salazones de San Fernando (Cádiz).</p>
+            <ul>
+              <li>Inicio, quiénes somos, contacto y blog.</li>
+              <li>Artículos sobre mojama, caballa y etiquetas.</li>
+              <li>Tono cercano con el producto local como protagonista.</li>
+            </ul>
+            <a class="open" href="#" data-lb>Ver la imagen del proyecto</a>
+          </div>
+        </article>
+
+        <article class="card" data-t="redes" style="--c:#7B5CFF">
+          <a class="pic" href="#" data-lb aria-label="Ampliar publicación de Mascotas Ávila"><img data-img="agallas.jpg" alt="Publicación de Instagram de Mascotas Ávila con Agallas el perro cobarde" loading="lazy"></a>
+          <div class="body">
+            <span class="chip">Instagram · Mascotas Ávila</span>
+            <h3>Agallas vs. Le Quack</h3>
+            <p>Un minijuego retro como gancho para conseguir un cupón de empanada de pollo para mascotas.</p>
+            <ul>
+              <li>Mecánica en tres pasos: datos, juego y cupón.</li>
+              <li>Copy con narrativa, emojis y hashtags de campaña.</li>
+              <li>Une lo online con la visita a tienda.</li>
+            </ul>
+            <a class="open" href="#" data-lb>Ver la publicación completa</a>
+          </div>
+        </article>
+
+        <article class="card" data-t="redes" style="--c:#C98A1B">
+          <a class="pic" href="#" data-lb aria-label="Ampliar email de El Corte Inglés"><img data-img="eci-1.jpg" alt="Email de El Corte Inglés: especial Halloween en perfumería" loading="lazy"></a>
+          <div class="body">
+            <span class="chip">Email marketing · El Corte Inglés</span>
+            <h3>Especial Halloween en perfumería</h3>
+            <p>Newsletter con cuenta atrás, botón de acción y bonificación del 20 % en cupón regalo.</p>
+            <ul>
+              <li>Jerarquía clara: oferta, plazo, botón y condiciones.</li>
+              <li>Cuadrícula de productos con precio antes y después.</li>
+              <li>Paleta morada y dorada de temporada.</li>
+            </ul>
+            <a class="open" href="#" data-lb>Ver el email</a>
+          </div>
+        </article>
+
+        <article class="card" data-t="grafico" style="--c:#3A6BFF">
+          <a class="pic" href="#" data-lb aria-label="Ampliar oferta de Carrefour"><img data-img="carrefour.jpg" alt="Pieza Black Friday de Carrefour sobre fondo azul oscuro" loading="lazy"></a>
+          <div class="body">
+            <span class="chip">Pieza promocional · Gran consumo</span>
+            <h3>Black Friday Carrefour</h3>
+            <p>Gráfica de oferta con la etiqueta de precio como símbolo y los colores de la marca.</p>
+            <ul>
+              <li>Mensaje legible de un vistazo.</li>
+              <li>Contraste entre fondo oscuro, blanco y azul corporativo.</li>
+            </ul>
+            <a class="open" href="#" data-lb>Ver la pieza completa</a>
+          </div>
+        </article>
+
+        <article class="card" data-t="grafico" style="--c:#FF6B4A">
+          <a class="pic" href="#" data-lb aria-label="Ampliar cartel Terror en las aulas"><img data-img="terror-aulas.jpg" alt="Cartel del evento Terror en las aulas, 30 de octubre" loading="lazy"></a>
+          <div class="body">
+            <span class="chip">Cartel · IES Las Salinas</span>
+            <h3>Terror en las aulas</h3>
+            <p>Cartel de Halloween para un evento del instituto, con fecha, hora y lugar bien resueltos.</p>
+            <ul>
+              <li>Serif caligráfica frente a condensada de gran tamaño.</li>
+              <li>Paleta limitada a negro, hueso y rojo.</li>
+              <li>Lema propio: «Atrévete… si puedes».</li>
+            </ul>
+            <a class="open" href="#" data-lb>Ver el cartel completo</a>
+          </div>
+        </article>
+
+        <article class="card" data-t="web" style="--c:#7A1F2B">
+          <div class="body">
+            <span class="chip">Landing + chatbot · Apps Script</span>
+            <h3>Cine Avenida</h3>
+            <p>Página con cartelera, precios y ubicación, más un chatbot que resuelve las dudas frecuentes.</p>
+            <ul>
+              <li>Chat conectado a Google Sheets.</li>
+              <li>Editor sin código para cambiar las respuestas.</li>
+            </ul>
+            <a class="open" href="https://script.google.com/macros/s/AKfycby6MkJSCIXHAJlIfxqk4JeDMBW4bsPE_sMIsN44uBnjpHYBdT-fkKOrEKItCjW1T-4nNQ/exec" target="_blank" rel="noopener">Abrir la landing del Cine Avenida</a>
+            <p class="code">Para acceder al editor, una vez dentro, el código es <strong>12345</strong>.</p>
+          </div>
+        </article>
+
+        <article class="card" data-t="web" style="--c:#0058A3">
+          <div class="body">
+            <span class="chip">Landing de captación · Apps Script</span>
+            <h3>IKEA Family</h3>
+            <p>Página para captar socios de un club de fidelización, con formulario de alta y baja desde el propio email.</p>
+            <ul>
+              <li>Registro de socios en hoja de cálculo.</li>
+              <li>Baja con confirmación, pensada para la normativa de comunicaciones comerciales.</li>
+            </ul>
+            <a class="open" href="https://script.google.com/a/macros/lassalinassf.es/s/AKfycbzmO3TYCyDv0Np52h0hJM12gHkUFj6MguKf2KhRLWR397kyrswHRrJmYAEGKuMa_3mYMA/exec" target="_blank" rel="noopener">Abrir la landing de IKEA Family</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <p class="kick">Lo que he trabajado en estos proyectos.</p>
+      <div class="skills">
+        <div style="--c:var(--coral)">
+          <h3>Marketing y publicidad</h3>
+          <div class="tags"><span>Campañas promocionales</span><span>Email marketing</span><span>Copywriting</span><span>Redes sociales</span><span>Captación y fidelización</span></div>
+        </div>
+        <div style="--c:var(--violet)">
+          <h3>Diseño y contenido</h3>
+          <div class="tags"><span>Carteles</span><span>Identidad de campaña</span><span>Maquetación de newsletters</span><span>Blog de marca</span></div>
+        </div>
+        <div style="--c:var(--mint)">
+          <h3>Herramientas</h3>
+          <div class="tags"><span>WordPress</span><span>HTML y CSS</span><span>Google Sheets</span><span>Apps Script</span><span>Chatbots por reglas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion">
+      <h2>Formación</h2>
+      <div class="edu">
+        <i aria-hidden="true">🎓</i>
+        <div><b>Técnico Superior en Marketing y Publicidad</b><span>Formación Profesional de Grado Superior</span></div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="contact">
+        <h2>¿Hablamos?</h2>
+        <p>Si tienes una campaña, unas prácticas o un proyecto en mente, escríbeme.</p>
+        <a class="mail" href="mailto:gabrielgarciaandrade07@gmail.com">gabrielgarciaandrade07@gmail.com</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>© 2026 Gabriel García Andrade. Los proyectos de marcas reales son ejercicios formativos y no están afiliados a las empresas mencionadas.</footer>
+
+<script>
+(function(){
+  var bs=document.querySelectorAll('.filters button'),cs=document.querySelectorAll('.card');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    cs.forEach(function(c){c.hidden=b.dataset.f!=='todo'&&c.dataset.t!==b.dataset.f});
+  })});
+
+  // Carpeta donde están tus imágenes (cambia TUUSUARIO por tu usuario de GitHub)
+  var BASE='https://TUUSUARIO.github.io/img/';
+
+  document.querySelectorAll('img[data-img]').forEach(function(i){
+    i.src=BASE+i.dataset.img;
+    i.onerror=function(){i.style.display='none'};
+  });
+
+  // Todos los enlaces "Ver..." y las imágenes abren la pieza en una pestaña nueva
+  document.querySelectorAll('[data-lb]').forEach(function(a){
+    var im=a.closest('.card').querySelector('img');
+    a.href=BASE+im.dataset.img;
+    a.target='_blank';
+    a.rel='noopener';
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href');if(id==='#')return;
+    a.addEventListener('click',function(e){var d=document.querySelector(id);if(d){e.preventDefault();d.scrollIntoView({behavior:'smooth'})}});
+  });
+})();
+</script>
+</body>
+</html>
